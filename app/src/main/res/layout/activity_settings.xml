@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <!-- Dark Mode Switch -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="@color/dark_gray"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center_vertical"
+            android:clipToPadding="false"
+            android:backgroundTint="@color/dark_gray"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:radius="12dp">
+
+            <TextView
+                android:text="Dark Mode"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content" />
+
+            <Switch
+                android:id="@+id/switchDark"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Privacy Policy Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPrivacy"
+            android:text="Privacy Policy"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/primary"
+            android:textColor="@color/white"
+            style="@style/Widget.Material3.Button"/>
+
+        <!-- Rate Us Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRate"
+            android:text="Rate Us"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/secondary"
+            android:textColor="@color/black"
+            style="@style/Widget.Material3.Button"/>
+
+        <!-- Share Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnShare"
+            android:text="Share App"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/accent"
+            android:textColor="@color/white"
+            style="@style/Widget.Material3.Button"/>
+    </LinearLayout>
+</ScrollView>
